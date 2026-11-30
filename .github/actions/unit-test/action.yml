@@ -1,0 +1,15 @@
+name: Unit Test
+description: jest 유닛 테스트
+
+runs:
+  using: composite
+  
+  steps:
+    - uses: actions/checkout@v7
+
+    - uses: ./.github/actions/setup-project
+    
+    - name: Jest
+      shell: bash
+      run: pnpm jest
+      

@@ -1,0 +1,8 @@
+allowBuilds:
+  '@parcel/watcher': true
+  sharp: true
+  unrs-resolver: true
+overrides:
+  next>postcss: ^8.5.23 # nextjs 의존성 취약점 대처
+  glob: ^14.0.2 # jest 의존성 취약점 대처
+  minimatch: ^11.0.1 # jest 의존성 취약점 대처

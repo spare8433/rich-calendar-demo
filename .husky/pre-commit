@@ -1,7 +1,7 @@
 #!/bin/sh
 
 echo "🔍 commit 이전에 lint 규칙을 적용합니다..."
-if pnpm dlx lint-staged; then
+if pnpm exec lint-staged; then
   echo "✅ 모든 lint 규칙이 성공적으로 적용되었습니다."
   exit 0
 else
